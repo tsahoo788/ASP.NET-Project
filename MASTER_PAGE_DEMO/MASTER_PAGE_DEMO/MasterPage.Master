@@ -1,0 +1,33 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.master.cs" Inherits="MASTER_PAGE_DEMO.MasterPage" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <%--<link href="CSS/sTYLE.CSS" rel="stylesheet" type="text/css" />--%>
+    <link href="CSS/Style.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="wrapper">
+            <div class="header">
+                <%--<h1>THIS IS THE HEADER OF MY NEW WEBSITE !!</h1>--%>
+                <img src="images/1 (2).jpg" width="850px" />
+            </div>
+            <div>
+            
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            
+            </asp:ContentPlaceHolder>
+            
+            </div>
+            <div class="footer">
+                <h3>ALL RIGHTS RESERVED WITH MY WEBSITE &COPY; 2022</h3>
+            </div>
+        </div>
+    </form>
+</body>
+</html>
